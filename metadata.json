@@ -1,0 +1,5 @@
+{
+  "name": "Kastro Test Management Tool",
+  "description": "A comprehensive, modern, and fully functional Test Management Tool designed for quality assurance teams. It provides features for managing projects, test cases, test runs, defects, and reporting, all with a clean, responsive interface and persistent local storage.",
+  "requestFramePermissions": []
+}
